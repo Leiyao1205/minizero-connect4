@@ -1,0 +1,15 @@
+{
+  "human": "X",
+  "opponent": "random",
+  "columns": 7,
+  "moves": [
+    2,
+    6,
+    3,
+    5,
+    4,
+    0,
+    1
+  ],
+  "result": "human wins"
+}
